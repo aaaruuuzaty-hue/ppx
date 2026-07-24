@@ -20,49 +20,72 @@ body{
   font-family: Inter,sans-serif;
   background-color: #F5F5F7;
 }
+
 .header{
   margin: 16px 0 32px;
 }
+
 .wrapper__top{
   background-color: white;
   padding: 12px 15px;
   border-radius: 12px;
   display: flex;
   align-items: center;
-  justify-content:space-between;
+  justify-content: space-between;
 }
+
 .header__link{
   display: flex;
   align-items: center;
   gap: 48px;
 }
+
 .header__lang{
   display: flex;
   align-items: center;
   gap: 12px;
 }
+
 .header__text,.header__links{
   font-weight: 500;
   font-size: 16px;
   line-height: 24px;
-  letter-spacing:0;
+  letter-spacing: 0;
+  vertical-align: middle;
   color: #1D1D1F;
 }
+
 .header__phone,.wrapper__box{
   display: flex;
   align-items: center;
   gap: 12px;
 }
 
-.wrapper__bottom{
+.wrapper__button{
   padding: 6px 16px;
   background-color: white;
   max-width: 816px;
   display: flex;
   gap: 8px;
   border-radius: 12px;
-  margin: 16px auto 0 ;
+  margin: 16px auto 0;
   cursor: pointer;
 }
-//header-end
+
+//header and
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 

@@ -70,6 +70,7 @@ body {
   font-size: 16px;
   line-height: 24px;
   letter-spacing: 0;
+  vertical-align: middle;
   color: #1D1D1F;
 }
 
@@ -83,7 +84,7 @@ body {
   gap: 12px;
 }
 
-.wrapper__bottom {
+.wrapper__button {
   padding: 6px 16px;
   background-color: white;
   max-width: 816px;
@@ -112,7 +113,6 @@ body {
       -ms-flex-align: center;
           align-items: center;
   padding-left: 94px;
-  border-radius: 24px;
 }
 
 .first__title {
@@ -133,30 +133,15 @@ body {
   margin-bottom: 24px;
 }
 
-.first__bth {
+.first__btn {
   padding: 15px 80px;
   font-weight: 500;
   font-size: 16px;
   line-height: 24px;
   letter-spacing: 0;
   text-align: center;
-  color: #FFFFFF;
+  color: white;
   border: none;
   background-color: #00CC2D;
   border-radius: 12px;
-}
-
-.third__box {
-  display: -webkit-box;
-  display: -ms-flexbox;
-  display: flex;
-  -webkit-box-pack: justify;
-      -ms-flex-pack: justify;
-          justify-content: space-between;
-}
-
-.third__bth {
-  background-color: white;
-  color: #00CC2D;
-  border: none;
 }
