@@ -1,0 +1,140 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap%27");
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style-type: none;
+  text-decoration: none;
+}
+img{
+  max-width: 100%;
+}
+button{
+  cursor: pointer;
+}
+.container{
+  max-width: 1580px;
+  margin: 0 auto;
+}
+body{
+  font-family: Inter,sans-serif;
+  background-color: #F5F5F7;
+}
+
+.header{
+  margin: 16px 0 32px;
+}
+
+.wrapper__top{
+  background-color: white;
+  padding: 12px 15px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header__link{
+  display: flex;
+  align-items: center;
+  gap: 48px;
+}
+
+.header__lang{
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.header__text,.header__links{
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0;
+  vertical-align: middle;
+  color: #1D1D1F;
+}
+
+.header__phone,.wrapper__box{
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.wrapper__button{
+  padding: 6px 16px;
+  background-color: white;
+  max-width: 816px;
+  display: flex;
+  gap: 8px;
+  border-radius: 12px;
+  margin: 16px auto 0;
+  cursor: pointer;
+}
+
+//header and
+
+.first{
+  margin-bottom: 124px;
+}
+
+.first__wrapper{
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 94px;
+}
+
+.first__title{
+  font-weight: 700;
+  font-size: 64px;
+  line-height: 82px;
+  letter-spacing: 0;
+  color: #1D1D1F;
+  margin-bottom: 16px;
+}
+
+.first__text{
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 28px;
+  letter-spacing: 0;
+  color: #686870;
+  margin-bottom: 24px;
+}
+
+.first__btn{
+  padding: 15px 80px;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0;
+  text-align: center;
+  color: white;
+  border: none;
+  background-color: #00CC2D;
+  border-radius: 12px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
